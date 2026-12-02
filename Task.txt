@@ -1,0 +1,11 @@
+Date: 02/12/2026
+
+Intermediate & Advanced Session – Task 1
+
+Task: Personal Portfolio Card
+Create a responsive personal portfolio card using HTML, CSS, and JavaScript.
+The portfolio card should showcase your personal details, skills, projects, and contact information in an attractive and well-organized design.
+Submission Deadline: 3 December 2026, before 10:00 AM.
+
+Technical Lead,
+SpireX Foundation
