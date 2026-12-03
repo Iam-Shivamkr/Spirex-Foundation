@@ -1,0 +1,291 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #080f1e;
+    color: #fff;
+    min-height: 100vh;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.resume-card {
+    width: 100%;
+    max-width: 900px;
+    background: #111c30;
+    border: 1px solid #253550;
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.4);
+    animation: appear 0.8s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.header {
+    padding: 40px;
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    background: linear-gradient(120deg, #172c4d, #102039);
+    border-bottom: 1px solid #293c58;
+}
+
+
+.profile {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 4px solid #60a5fa;
+    padding: 4px;
+    background: linear-gradient(135deg, #2563eb, #38bdf8);
+    flex-shrink: 0;
+    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+}
+
+.profile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 50%;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.profile:hover img {
+    transform: scale(1.1);
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.header h3 {
+    color: #60a5fa;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.header p {
+    color: #aabbd2;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.content {
+    padding: 35px 40px;
+}
+
+.section {
+    margin-bottom: 30px;
+}
+
+.section h2 {
+    font-size: 18px;
+    margin-bottom: 17px;
+    color: #60a5fa;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.section h2::before {
+    content: "";
+    width: 4px;
+    height: 20px;
+    background: #3b82f6;
+    border-radius: 5px;
+}
+
+.section p,
+.section li {
+    color: #b7c5d8;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.education-box,
+.experience-box,
+.project-box {
+    background: #17243a;
+    border: 1px solid #273a56;
+    padding: 18px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    transition: 0.3s;
+}
+
+.education-box:hover,
+.experience-box:hover,
+.project-box:hover {
+    border-color: #3b82f6;
+    transform: translateY(-3px);
+}
+
+.box-title {
+    color: white;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.date {
+    color: #60a5fa;
+    font-size: 12px;
+    margin: 7px 0;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    padding: 9px 15px;
+    background: #1e3454;
+    border: 1px solid #304c70;
+    border-radius: 8px;
+    color: #bfdbfe;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.contact-item {
+    padding: 14px;
+    background: #17243a;
+    border-radius: 10px;
+    border: 1px solid #273a56;
+    color: #cbd5e1;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    color: #60a5fa;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+
+.buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+button {
+    padding: 13px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+    transform: translateY(-2px);
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #3b82f6;
+}
+
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #0d1729;
+    color: #8193ac;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 30px 20px;
+    }
+
+    .header h1 {
+        font-size: 24px;
+    }
+
+    .content {
+        padding: 25px 20px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+
+@media print {
+    body {
+        background: white;
+        padding: 0;
+    }
+
+    .resume-card {
+        box-shadow: none;
+        max-width: 100%;
+    }
+
+    .buttons {
+        display: none;
+    }
+
+    .resume-card,
+    .education-box,
+    .experience-box,
+    .project-box,
+    .contact-item {
+        break-inside: avoid;
+    }
+}
