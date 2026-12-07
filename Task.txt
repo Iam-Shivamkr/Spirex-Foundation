@@ -8,4 +8,54 @@ The portfolio card should showcase your personal details, skills, projects, and 
 Submission Deadline: 3 December 2026, before 10:00 AM.
 
 Technical Lead,
-SpireX Foundation
+SpireX Foundation 
+
+Date:03/12/2026
+
+Intermediate/Advanced:
+Task 2:
+*Simple CV/Resume Card*
+
+A clean and responsive personal CV/resume webpage built using HTML, CSS, and JavaScript to showcase education, skills, experience, projects, and contact details.
+
+Submission for this task on 4th December 2026 before 07:00 PM 
+
+Technical Lead,
+SpireX Foundation.
+
+
+Date:04/12/2026
+
+Task 3:
+*Responsive Navigation Bar With Mobile Menu*
+
+A responsive navigation bar built using HTML, CSS, and JavaScript that adapts smoothly to desktop and mobile screens with a toggle menu.
+
+Submission for this task on 5th December 2026 before 07:00 PM 
+
+Technical Lead,
+SpireX Foundation.
+
+
+Date:05/12/2026
+
+Task 4:
+*Pricing Cards Section*
+
+ A responsive pricing cards layout that displays different plans, features, and prices using HTML, CSS, and JavaScript.
+
+Submission for this task on 6th December 2026 before 07:00 PM 
+
+Technical Lead,
+SpireX Foundation.
+
+
+Date:06/12/2026
+
+Intermediate/Advanced 
+Task 5:
+*Testimonials Section*
+
+ A responsive and interactive testimonials section built using HTML, CSS, and JavaScript to showcase customer feedback in an attractive card-based layout.
+
+Submission for this task on 7th December 2026 before 07:00 PM
