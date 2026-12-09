@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #080d1b, #111c35, #080d1b);
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.clock-container {
+    width: 90%;
+    max-width: 650px;
+    padding: 45px 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(0, 195, 255, 0.25);
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(0, 195, 255, 0.12);
+    backdrop-filter: blur(15px);
+}
+
+.clock-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    color: #00d9ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.status-dot {
+    width: 9px;
+    height: 9px;
+    background: #00ff9d;
+    border-radius: 50%;
+    box-shadow: 0 0 12px #00ff9d;
+    animation: blink 1s infinite;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 400;
+    color: #b8c7df;
+    margin-bottom: 25px;
+}
+
+.time-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.time {
+    font-family: 'Orbitron', sans-serif;
+    font-size: clamp(42px, 10vw, 75px);
+    font-weight: 700;
+    color: #00d9ff;
+    text-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.colon {
+    font-size: 55px;
+    color: #ffffff;
+    animation: blink 1s infinite;
+}
+
+.seconds {
+    color: #ffffff;
+}
+
+.ampm {
+    font-size: 18px;
+    color: #00d9ff;
+    margin-left: 5px;
+    align-self: center;
+}
+
+.date-box {
+    margin-top: 30px;
+    line-height: 2;
+}
+
+#day {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+#date {
+    color: #9eacc5;
+    font-size: 15px;
+}
+
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    border: 1px solid #00d9ff;
+    border-radius: 30px;
+    background: transparent;
+    color: #00d9ff;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #00d9ff;
+    color: #080d1b;
+    box-shadow: 0 0 20px rgba(0, 217, 255, 0.5);
+}
+
+.footer {
+    margin-top: 35px;
+    font-size: 11px;
+    color: #71809b;
+}
+
+@keyframes blink {
+    50% {
+        opacity: 0.3;
+    }
+}
+
+@media (max-width: 480px) {
+    .clock-container {
+        padding: 35px 15px;
+    }
+
+    .time-box {
+        gap: 3px;
+    }
+
+    .ampm {
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+}

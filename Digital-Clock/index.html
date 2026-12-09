@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Clock</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="clock-container">
+
+        <div class="clock-header">
+            <span class="status-dot"></span>
+            <p>LIVE DIGITAL CLOCK</p>
+        </div>
+
+        <h1>Current Time</h1>
+
+        <div class="time-box">
+            <div class="time" id="hours">00</div>
+            <span class="colon">:</span>
+            <div class="time" id="minutes">00</div>
+            <span class="colon">:</span>
+            <div class="time seconds" id="seconds">00</div>
+            <span class="ampm" id="ampm">AM</span>
+        </div>
+
+        <div class="date-box">
+            <p id="day">Monday</p>
+            <p id="date">01 January 2026</p>
+        </div>
+
+        <button id="formatBtn">Switch to 24-Hour Format</button>
+
+        <p class="footer">Designed with HTML, CSS & JavaScript BY <span>Shivam Kumar</span></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
