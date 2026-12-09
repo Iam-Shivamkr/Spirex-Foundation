@@ -59,3 +59,13 @@ Task 5:
  A responsive and interactive testimonials section built using HTML, CSS, and JavaScript to showcase customer feedback in an attractive card-based layout.
 
 Submission for this task on 7th December 2026 before 07:00 PM
+
+Date:08/12/2026
+
+Intermediate/Advanced 
+Task 6:
+*Digital Clock*
+
+ A real-time digital clock built using HTML, CSS, and JavaScript that dynamically displays the current time and updates every second with a clean, responsive interface.
+
+Submission for this task on 9th December 2026 before 07:00 PM
