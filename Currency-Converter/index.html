@@ -1,0 +1,316 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f5f8f5">
+
+    <title>Currency Flow | Currency Converter</title>
+
+    <meta name="description"
+        content="Convert international currencies with ease using exchange rates from around the world.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- INTRO -->
+        <section class="intro">
+
+            <div class="tag">
+                <span>✦</span>
+                SMART GLOBAL CURRENCY EXCHANGE
+            </div>
+
+            <h1>
+                Currency Exchange,
+                <span>Made Simple.</span>
+            </h1>
+
+            <p>
+                Convert currencies worldwide with confidence and ease.
+            </p>
+
+            <div class="currency-highlights">
+                <span>🇺🇸 USD</span>
+                <span>🇮🇳 INR</span>
+                <span>🇪🇺 EUR</span>
+                <span>🇬🇧 GBP</span>
+                <span>🇯🇵 JPY</span>
+            </div>
+
+        </section>
+
+
+        <!-- CONVERTER CARD -->
+        <section class="converter">
+
+            <div class="converter-top">
+
+                <div>
+                    <span class="section-label">QUICK CONVERSION</span>
+                    <h2>Currency Converter</h2>
+                    <p>Calculate your exchange in seconds.</p>
+                </div>
+
+                <div class="converter-icon">
+                    ⇄
+                </div>
+
+            </div>
+
+
+            <!-- SOURCE CURRENCY -->
+            <div class="currency-panel">
+
+                <div class="panel-label">
+                    <label for="amount">YOU HAVE</label>
+                    <span>Enter amount</span>
+                </div>
+
+                <div class="currency-row">
+
+                    <!-- Amount on LEFT -->
+                    <div class="amount-wrap">
+
+                        <span class="currency-symbol" id="fromSymbol">$</span>
+
+                        <input
+                            type="number"
+                            id="amount"
+                            value="100"
+                            min="0"
+                            step="any"
+                            placeholder="0.00"
+                            aria-label="Enter amount to convert"
+                        >
+
+                    </div>
+
+                    <!-- Currency on RIGHT -->
+                    <div class="currency-choice">
+
+                        <span class="flag" id="fromFlag">🇺🇸</span>
+
+                        <select
+                            id="fromCurrency"
+                            aria-label="Select source currency">
+
+                            <option value="">Loading...</option>
+
+                        </select>
+
+                        <span class="chevron">⌄</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- SWAP -->
+            <div class="swap-row">
+
+                <div class="swap-line"></div>
+
+                <button
+                    id="swapBtn"
+                    class="swap-button"
+                    type="button"
+                    aria-label="Swap currencies"
+                    title="Swap currencies">
+
+                    ⇅
+
+                </button>
+
+                <div class="swap-line"></div>
+
+            </div>
+
+
+            <!-- TARGET CURRENCY -->
+            <div class="currency-panel result-panel">
+
+                <div class="panel-label">
+                    <label for="toCurrency">YOU GET</label>
+                    <span>Converted amount</span>
+                </div>
+
+                <div class="currency-row">
+
+                    <!-- Result on LEFT -->
+                    <div class="output-wrap">
+
+                        <span class="output-symbol" id="toSymbol">₹</span>
+
+                        <output id="result" aria-live="polite">
+                            —
+                        </output>
+
+                    </div>
+
+                    <!-- Currency on RIGHT -->
+                    <div class="currency-choice">
+
+                        <span class="flag" id="toFlag">🇮🇳</span>
+
+                        <select
+                            id="toCurrency"
+                            aria-label="Select target currency">
+
+                            <option value="">Loading...</option>
+
+                        </select>
+
+                        <span class="chevron">⌄</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- RATE INFORMATION -->
+            <div class="rate-card">
+
+                <div class="rate-icon">
+                    ↗
+                </div>
+
+                <div class="rate-details">
+
+                    <span>EXCHANGE RATE</span>
+
+                    <strong id="rateText">
+                        Fetching exchange rate...
+                    </strong>
+
+                </div>
+
+                <div class="rate-badge">
+                    REFERENCE RATE
+                </div>
+
+            </div>
+
+
+            <!-- CONVERT BUTTON -->
+            <button
+                id="convertBtn"
+                class="convert-button"
+                type="button"
+                disabled>
+
+                <span id="buttonText">
+                    Loading currencies...
+                </span>
+
+                <span class="button-arrow">→</span>
+
+            </button>
+
+
+            <!-- ERROR -->
+            <div
+                id="errorMessage"
+                class="error-message"
+                role="alert"
+                aria-live="polite">
+            </div>
+
+
+            <!-- UPDATED TIME -->
+            <div class="updated">
+
+                <span class="updated-dot"></span>
+
+                <span id="updatedText">
+                    Connecting to exchange service...
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- POPULAR CURRENCIES -->
+        <section class="popular">
+
+            <div class="popular-heading">
+
+                <div>
+                    <h3>Popular currencies</h3>
+                    <p>Choose a currency to get started.</p>
+                </div>
+
+                <span class="popular-label">QUICK SELECT</span>
+
+            </div>
+
+
+            <div class="popular-list">
+
+                <button type="button" data-currency="USD">
+                    🇺🇸 <span>USD</span>
+                </button>
+
+                <button type="button" data-currency="INR">
+                    🇮🇳 <span>INR</span>
+                </button>
+
+                <button type="button" data-currency="EUR">
+                    🇪🇺 <span>EUR</span>
+                </button>
+
+                <button type="button" data-currency="GBP">
+                    🇬🇧 <span>GBP</span>
+                </button>
+
+                <button type="button" data-currency="JPY">
+                    🇯🇵 <span>JPY</span>
+                </button>
+
+                <button type="button" data-currency="AED">
+                    🇦🇪 <span>AED</span>
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- INFORMATION -->
+        <section class="trust-note">
+
+            <div class="trust-icon">✓</div>
+
+            <p>
+                <strong>Simple. Fast. Transparent.</strong>
+                <br>
+                Exchange rates are reference rates. Actual bank and
+                payment provider rates may vary.
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1097 @@
+
+/* =========================================
+   CURRENCY FLOW - DESIGN SYSTEM
+========================================= */
+
+:root {
+    --background: #f5f8f5;
+    --surface: #ffffff;
+    --surface-soft: #f8faf8;
+
+    --navy: #19332e;
+    --text: #30443e;
+    --muted: #899a92;
+
+    --green: #16876b;
+    --green-dark: #106c54;
+    --green-light: #e9f5ef;
+
+    --border: #e7eee8;
+
+    --shadow:
+        0 18px 55px rgba(31, 75, 55, 0.07);
+
+    --font-heading: 'Manrope', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+}
+
+
+/* =========================================
+   RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--background);
+    color: var(--text);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid rgba(22, 135, 107, 0.2);
+    outline-offset: 3px;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.container {
+    width: min(100% - 36px, 600px);
+    margin: 0 auto;
+    padding: 48px 0 45px;
+}
+
+
+/* =========================================
+   INTRO SECTION
+========================================= */
+
+.intro {
+    text-align: center;
+    margin-bottom: 34px;
+}
+
+.tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    padding: 9px 15px;
+
+    background: var(--green-light);
+    color: var(--green);
+
+    border: 1px solid #dcefe3;
+    border-radius: 50px;
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+
+    margin-bottom: 20px;
+}
+
+.tag span {
+    font-size: 14px;
+}
+
+.intro h1 {
+    font-family: var(--font-heading);
+    color: var(--navy);
+
+    font-size: clamp(27px, 5vw, 38px);
+    line-height: 1.25;
+
+    letter-spacing: -1.6px;
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+.intro h1 span {
+    color: var(--green);
+}
+
+.intro p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+
+    margin-top: 12px;
+}
+
+
+/* =========================================
+   CURRENCY HIGHLIGHTS
+========================================= */
+
+.currency-highlights {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 9px;
+    margin-top: 20px;
+}
+
+.currency-highlights span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+
+    padding: 8px 13px;
+
+    border: 1px solid var(--border);
+    background: var(--surface);
+
+    border-radius: 50px;
+
+    color: var(--text);
+    font-size: 11px;
+    font-weight: 700;
+
+    transition: 0.25s ease;
+}
+
+.currency-highlights span:hover {
+    border-color: #a5d2ba;
+    background: var(--green-light);
+}
+
+
+/* =========================================
+   CONVERTER CARD
+========================================= */
+
+.converter {
+    position: relative;
+
+    background: var(--surface);
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    padding: 28px;
+
+    box-shadow: var(--shadow);
+}
+
+.converter-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.section-label {
+    display: block;
+
+    color: var(--green);
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.6px;
+
+    margin-bottom: 7px;
+}
+
+.converter-top h2 {
+    font-family: var(--font-heading);
+
+    font-size: 21px;
+    font-weight: 800;
+
+    color: var(--navy);
+    letter-spacing: -0.5px;
+}
+
+.converter-top p {
+    color: var(--muted);
+    font-size: 12px;
+
+    margin-top: 5px;
+}
+
+.converter-icon {
+    width: 46px;
+    height: 46px;
+
+    display: grid;
+    place-items: center;
+
+    background: var(--green-light);
+    color: var(--green);
+
+    border-radius: 14px;
+
+    font-size: 25px;
+    flex-shrink: 0;
+}
+
+
+/* =========================================
+   CURRENCY PANELS
+========================================= */
+
+.currency-panel {
+    background: var(--surface-soft);
+
+    border: 1px solid var(--border);
+    border-radius: 15px;
+
+    padding: 19px 18px;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease;
+}
+
+.currency-panel:focus-within {
+    border-color: #8fc7a8;
+    background: #fbfdfb;
+}
+
+.panel-label {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.panel-label label {
+    color: var(--navy);
+
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.panel-label span {
+    color: #9aa9a1;
+    font-size: 10px;
+}
+
+
+/* =========================================
+   CURRENCY ROW ALIGNMENT
+   LEFT = AMOUNT
+   RIGHT = CURRENCY
+========================================= */
+
+.currency-row {
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+    align-items: center;
+
+    width: 100%;
+    min-width: 0;
+    gap: 12px;
+}
+
+
+/* =========================================
+   AMOUNT INPUT
+========================================= */
+
+.amount-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+}
+
+.currency-symbol {
+    color: #91a39a;
+    font-size: 19px;
+    font-weight: 600;
+    flex-shrink: 0;
+}
+
+#amount {
+    width: 100%;
+    min-width: 0;
+
+    background: transparent;
+    border: none;
+    outline: none;
+
+    color: var(--navy);
+
+    font-family: var(--font-heading);
+    font-size: clamp(24px, 5vw, 32px);
+    font-weight: 800;
+
+    text-align: left;
+    letter-spacing: -1px;
+}
+
+#amount:focus {
+    outline: none;
+}
+
+#amount::placeholder {
+    color: #c3cec7;
+}
+
+#amount::-webkit-inner-spin-button,
+#amount::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+#amount[type="number"] {
+    -moz-appearance: textfield;
+}
+
+
+/* =========================================
+   CURRENCY SELECTOR
+========================================= */
+
+.currency-choice {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    flex-shrink: 0;
+    gap: 8px;
+
+    position: relative;
+
+    padding: 9px 11px;
+
+    background: #ffffff;
+
+    border: 1px solid var(--border);
+    border-radius: 10px;
+
+    transition: 0.2s ease;
+}
+
+.currency-choice:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px rgba(22, 135, 107, 0.07);
+}
+
+.flag {
+    font-size: 23px;
+    line-height: 1;
+    flex-shrink: 0;
+}
+
+.currency-choice select {
+    appearance: none;
+    -webkit-appearance: none;
+
+    width: 82px;
+
+    padding: 2px 13px 2px 0;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: var(--navy);
+
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+}
+
+.currency-choice select option {
+    color: var(--navy);
+    background: white;
+}
+
+.chevron {
+    position: absolute;
+    right: 9px;
+
+    color: var(--green);
+    font-size: 16px;
+
+    pointer-events: none;
+}
+
+
+/* =========================================
+   SWAP BUTTON
+========================================= */
+
+.swap-row {
+    height: 52px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+}
+
+.swap-line {
+    height: 1px;
+    flex: 1;
+
+    background: var(--border);
+}
+
+.swap-button {
+    width: 39px;
+    height: 39px;
+
+    display: grid;
+    place-items: center;
+
+    border: 1px solid #dce9df;
+    border-radius: 50%;
+
+    background: white;
+    color: var(--green);
+
+    font-size: 22px;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.35s ease,
+        background 0.25s ease;
+}
+
+.swap-button:hover {
+    transform: rotate(180deg);
+    background: var(--green-light);
+}
+
+.swap-button:active {
+    transform: scale(0.92);
+}
+
+
+/* =========================================
+   RESULT PANEL
+========================================= */
+
+.result-panel {
+    background: #f1f8f3;
+    border-color: #e0eee4;
+}
+
+.result-panel:focus-within {
+    border-color: #8fc7a8;
+}
+
+.output-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+
+    flex: 1;
+    min-width: 0;
+    gap: 6px;
+}
+
+.output-symbol {
+    color: var(--green);
+    font-size: 19px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+#result {
+    display: block;
+
+    min-width: 0;
+    width: 100%;
+
+    color: var(--green-dark);
+
+    font-family: var(--font-heading);
+    font-size: clamp(23px, 5vw, 31px);
+    font-weight: 800;
+
+    letter-spacing: -1px;
+
+    overflow-wrap: anywhere;
+    text-align: left;
+}
+
+
+/* =========================================
+   EXCHANGE RATE CARD
+========================================= */
+
+.rate-card {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+    margin-top: 22px;
+
+    padding: 15px;
+
+    background: var(--green-light);
+    border: 1px solid #e1f0e6;
+    border-radius: 13px;
+}
+
+.rate-icon {
+    width: 37px;
+    height: 37px;
+
+    display: grid;
+    place-items: center;
+
+    background: white;
+    color: var(--green);
+
+    border-radius: 10px;
+
+    font-size: 20px;
+    flex-shrink: 0;
+}
+
+.rate-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.rate-details span {
+    display: block;
+
+    color: #7d9d8b;
+
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+
+    margin-bottom: 5px;
+}
+
+.rate-details strong {
+    display: block;
+
+    color: #286b51;
+    font-size: 12px;
+    font-weight: 700;
+
+    overflow-wrap: anywhere;
+}
+
+.rate-badge {
+    flex-shrink: 0;
+
+    padding: 7px 9px;
+
+    background: #d9eee1;
+    color: #398365;
+
+    border-radius: 7px;
+
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+
+/* =========================================
+   CONVERT BUTTON
+========================================= */
+
+.convert-button {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+
+    padding: 17px;
+
+    margin-top: 20px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: var(--green);
+    color: white;
+
+    font-size: 14px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition:
+        background 0.25s ease,
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.convert-button:hover:not(:disabled) {
+    background: var(--green-dark);
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 9px 20px rgba(22, 135, 107, 0.2);
+}
+
+.convert-button:active:not(:disabled) {
+    transform: translateY(0);
+}
+
+.convert-button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+}
+
+.button-arrow {
+    font-size: 19px;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+    min-height: 17px;
+
+    margin-top: 12px;
+
+    color: #c54b4b;
+    font-size: 11px;
+    line-height: 1.5;
+
+    text-align: center;
+}
+
+
+/* =========================================
+   UPDATED INFORMATION
+========================================= */
+
+.updated {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    margin-top: 12px;
+
+    color: #91a198;
+    font-size: 10px;
+    text-align: center;
+}
+
+.updated-dot {
+    width: 7px;
+    height: 7px;
+
+    flex-shrink: 0;
+
+    background: #25ae77;
+    border-radius: 50%;
+}
+
+
+/* =========================================
+   POPULAR CURRENCIES
+========================================= */
+
+.popular {
+    margin-top: 32px;
+}
+
+.popular-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+    margin-bottom: 15px;
+}
+
+.popular-heading h3 {
+    color: var(--navy);
+
+    font-family: var(--font-heading);
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.popular-heading p {
+    color: var(--muted);
+    font-size: 11px;
+
+    margin-top: 4px;
+}
+
+.popular-label {
+    color: #91a198;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.popular-list {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+
+    gap: 9px;
+}
+
+.popular-list button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 10px 14px;
+
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+
+    color: var(--navy);
+
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.popular-list button:hover,
+.popular-list button.active {
+    border-color: #a7d5bb;
+    background: var(--green-light);
+    color: var(--green);
+}
+
+.popular-list button:active {
+    transform: scale(0.96);
+}
+
+
+/* =========================================
+   INFORMATION NOTE
+========================================= */
+
+.trust-note {
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    margin-top: 25px;
+    padding: 16px;
+
+    background: rgba(255, 255, 255, 0.65);
+
+    border: 1px solid var(--border);
+    border-radius: 13px;
+}
+
+.trust-icon {
+    width: 32px;
+    height: 32px;
+
+    display: grid;
+    place-items: center;
+
+    flex-shrink: 0;
+
+    background: var(--green-light);
+    color: var(--green);
+
+    border-radius: 50%;
+
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.trust-note p {
+    color: #87958d;
+
+    font-size: 11px;
+    line-height: 1.7;
+}
+
+.trust-note strong {
+    color: var(--navy);
+    font-size: 12px;
+}
+
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 650px) {
+
+    .container {
+        width: min(100% - 32px, 520px);
+        padding-top: 38px;
+    }
+
+    .intro h1 {
+        font-size: clamp(25px, 5vw, 32px);
+    }
+
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .container {
+        width: calc(100% - 28px);
+        padding: 30px 0 30px;
+    }
+
+    .intro {
+        margin-bottom: 25px;
+    }
+
+    .tag {
+        font-size: 8px;
+        padding: 8px 11px;
+        letter-spacing: 1px;
+        margin-bottom: 16px;
+    }
+
+    .intro h1 {
+        white-space: normal;
+
+        font-size: clamp(25px, 7vw, 32px);
+        letter-spacing: -1.2px;
+        line-height: 1.25;
+    }
+
+    .intro p {
+        font-size: 12px;
+        margin-top: 9px;
+    }
+
+    .currency-highlights {
+        gap: 6px;
+        margin-top: 16px;
+    }
+
+    .currency-highlights span {
+        padding: 7px 9px;
+        font-size: 10px;
+    }
+
+    .converter {
+        padding: 19px 14px;
+        border-radius: 18px;
+    }
+
+    .converter-top {
+        margin-bottom: 20px;
+    }
+
+    .converter-top h2 {
+        font-size: 18px;
+    }
+
+    .converter-top p {
+        font-size: 11px;
+    }
+
+    .converter-icon {
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+    }
+
+    .currency-panel {
+        padding: 15px 12px;
+    }
+
+    .panel-label {
+        margin-bottom: 16px;
+    }
+
+    .panel-label label {
+        font-size: 9px;
+    }
+
+    .panel-label span {
+        font-size: 9px;
+    }
+
+    .currency-row {
+        gap: 7px;
+    }
+
+    .currency-choice {
+        gap: 5px;
+        padding: 8px 7px;
+    }
+
+    .currency-choice select {
+        width: 61px;
+        font-size: 12px;
+        padding-right: 10px;
+    }
+
+    .flag {
+        font-size: 20px;
+    }
+
+    .chevron {
+        right: 5px;
+        font-size: 13px;
+    }
+
+    #amount {
+        font-size: 25px;
+    }
+
+    .currency-symbol,
+    .output-symbol {
+        font-size: 16px;
+    }
+
+    #result {
+        font-size: clamp(21px, 6vw, 26px);
+    }
+
+    .swap-row {
+        height: 45px;
+    }
+
+    .swap-button {
+        width: 35px;
+        height: 35px;
+        font-size: 20px;
+    }
+
+    .rate-card {
+        gap: 9px;
+        padding: 12px 10px;
+        margin-top: 18px;
+    }
+
+    .rate-icon {
+        width: 32px;
+        height: 32px;
+    }
+
+    .rate-details strong {
+        font-size: 10px;
+    }
+
+    .rate-badge {
+        padding: 6px;
+        font-size: 7px;
+    }
+
+    .convert-button {
+        padding: 15px;
+        font-size: 13px;
+    }
+
+    .popular {
+        margin-top: 27px;
+    }
+
+    .popular-heading h3 {
+        font-size: 14px;
+    }
+
+    .popular-list {
+        gap: 7px;
+    }
+
+    .popular-list button {
+        padding: 9px 11px;
+        font-size: 11px;
+    }
+
+    .trust-note {
+        padding: 13px;
+        margin-top: 22px;
+    }
+
+    .trust-note p {
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   EXTRA SMALL SCREENS
+========================================= */
+
+@media (max-width: 350px) {
+
+    .currency-panel {
+        padding: 13px 9px;
+    }
+
+    .currency-choice {
+        gap: 3px;
+        padding: 7px 5px;
+    }
+
+    .currency-choice select {
+        width: 54px;
+        font-size: 11px;
+    }
+
+    .flag {
+        font-size: 18px;
+    }
+
+    #amount {
+        font-size: 21px;
+    }
+
+    #result {
+        font-size: 20px;
+    }
+
+    .rate-badge {
+        display: none;
+    }
+
+}

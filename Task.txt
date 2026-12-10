@@ -69,3 +69,16 @@ Task 6:
  A real-time digital clock built using HTML, CSS, and JavaScript that dynamically displays the current time and updates every second with a clean, responsive interface.
 
 Submission for this task on 9th December 2026 before 07:00 PM
+
+Date:09/12/2026
+
+Advanced/Intermediate 
+Task 7:
+*Currency Converter*
+
+A web-based application that converts an amount from one currency to another using real-time exchange rates through an API, built with HTML, CSS, and JavaScript.
+
+Submission for this project is 10th December before 7:00 PM.
+
+Technical Lead,
+SpireX Foundation.
