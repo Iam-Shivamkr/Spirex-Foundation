@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Expense Tracker</h1>
+            <p>Manage your daily expenses easily.</p>
+        </header>
+
+        <div class="total-card">
+            <p>Total Expenses</p>
+            <h2 id="total">₹0</h2>
+        </div>
+
+        <div class="form-card">
+            <h3>Add New Expense</h3>
+
+            <input type="text" id="title" placeholder="Expense name">
+
+            <input type="number" id="amount" placeholder="Enter amount">
+
+            <select id="category">
+                <option value="">Select Category</option>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Education</option>
+                <option>Bills</option>
+                <option>Health</option>
+                <option>Other</option>
+            </select>
+
+            <button class="add-btn" onclick="addExpense()">
+                + Add Expense
+            </button>
+        </div>
+
+        <div class="list-card">
+            <h3>Recent Expenses</h3>
+
+            <select class="filter" id="filter" onchange="displayExpenses()">
+                <option value="All">All Categories</option>
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Education</option>
+                <option>Bills</option>
+                <option>Health</option>
+                <option>Other</option>
+            </select>
+            <button onclick="clearExpenses()">
+                Clear All Expenses
+            </button>
+
+            <div id="expenseList"></div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
