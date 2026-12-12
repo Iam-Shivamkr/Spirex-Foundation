@@ -1,0 +1,211 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f1f8f3;
+    font-family: 'DM Sans', sans-serif;
+    color: #183b2a;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px 15px;
+}
+
+.app {
+    width: 100%;
+    max-width: 620px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 38px;
+    font-weight: 800;
+}
+
+h1 span {
+    color: #16834b;
+}
+
+.subtitle {
+    color: #718477;
+    font-size: 14px;
+    margin: 10px 0 28px;
+}
+
+.search-box {
+    display: flex;
+    gap: 9px;
+    padding: 8px;
+    background: white;
+    border: 1px solid #e0ebe3;
+    border-radius: 13px;
+    box-shadow: 0 8px 25px rgba(22, 131, 75, 0.07);
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    padding: 12px;
+    font-size: 14px;
+    font-family: inherit;
+}
+
+.search-box button {
+    background: #16834b;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 0 23px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #105c36;
+}
+
+.initial-message {
+    color: #718477;
+    font-size: 14px;
+    padding: 55px 10px;
+}
+
+/* Country Result */
+
+.country-card {
+    margin-top: 25px;
+    background: white;
+    border: 1px solid #e0ebe3;
+    border-radius: 17px;
+    padding: 25px;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(22, 131, 75, 0.06);
+    animation: show 0.4s ease;
+}
+
+@keyframes show {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.country-top {
+    text-align: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #e8f0ea;
+}
+
+.country-flag {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.flag-fallback {
+    display: block;
+    margin: 0 auto 15px;
+    font-size: 70px;
+    line-height: 100px;
+}
+
+.country-top h2 {
+    font-size: 25px;
+    font-weight: 800;
+}
+
+.official {
+    font-size: 12px;
+    color: #839187;
+    margin-top: 6px;
+}
+
+.region {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 6px 13px;
+    background: #eaf6ee;
+    color: #16834b;
+    font-size: 11px;
+    font-weight: 700;
+    border-radius: 30px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 22px;
+}
+
+.info-item {
+    padding: 16px;
+    background: #f5faf6;
+    border: 1px solid #e8f0ea;
+    border-radius: 11px;
+}
+
+.info-item p {
+    font-size: 11px;
+    color: #839187;
+    margin-bottom: 7px;
+}
+
+.info-item h3 {
+    font-size: 14px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.loading {
+    padding: 40px 10px;
+    color: #16834b;
+    font-size: 14px;
+}
+
+.error {
+    margin-top: 25px;
+    padding: 25px;
+    background: white;
+    border-radius: 13px;
+    color: #d64b4b;
+    font-size: 14px;
+}
+
+@media (max-width: 450px) {
+    h1 {
+        font-size: 31px;
+    }
+
+    .country-card {
+        padding: 17px;
+    }
+
+    .info-grid {
+        gap: 9px;
+    }
+
+    .info-item {
+        padding: 12px;
+    }
+
+    .search-box button {
+        padding: 0 16px;
+    }
+}
