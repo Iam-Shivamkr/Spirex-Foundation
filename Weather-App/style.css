@@ -1,0 +1,774 @@
+/* ==============================
+   WEATHERLY - GLOBAL STYLES
+================================ */
+
+:root {
+  --primary: #f47721;
+  --primary-dark: #e65d0c;
+  --primary-light: #fff0e4;
+
+  --white: #ffffff;
+  --background: #fffaf6;
+  --text: #292522;
+  --muted: #89837e;
+  --border: #f1e8e1;
+
+  --shadow: 0 12px 35px rgba(115, 68, 35, 0.07);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: var(--background);
+  color: var(--text);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.app-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: auto;
+  padding: 0 7%;
+}
+
+/* ==============================
+   HEADER
+================================ */
+
+.header {
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-family: "Outfit", sans-serif;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.logo-icon {
+  width: 43px;
+  height: 43px;
+  background: var(--primary-light);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  font-size: 23px;
+}
+
+.logo-highlight {
+  color: var(--primary);
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.live-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #6c655e;
+  font-weight: 600;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: #26b875;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #e1f7eb;
+}
+
+.unit-toggle {
+  width: 42px;
+  height: 42px;
+  background: var(--primary);
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.unit-toggle:hover {
+  background: var(--primary-dark);
+  transform: translateY(-2px);
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  min-height: 405px;
+  margin-top: 35px;
+  padding: 65px 7%;
+  background: linear-gradient(120deg, #fff0e3, #ffe1c5);
+  border-radius: 25px;
+  display: flex;
+  align-items: center;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.eyebrow,
+.section-label {
+  color: var(--primary);
+  font-size: 11px;
+  letter-spacing: 2px;
+  font-weight: 800;
+}
+
+.eyebrow i {
+  margin-right: 7px;
+}
+
+.hero h1 {
+  font-family: "Outfit", sans-serif;
+  font-size: clamp(38px, 5vw, 60px);
+  line-height: 1.12;
+  margin: 20px 0;
+  letter-spacing: -1.8px;
+}
+
+.hero h1 span {
+  color: var(--primary);
+}
+
+.hero-content > p {
+  max-width: 480px;
+  color: #71655c;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.search-box {
+  width: min(100%, 500px);
+  height: 60px;
+  background: white;
+  border: 1px solid rgba(244, 119, 33, 0.12);
+  border-radius: 13px;
+  margin-top: 27px;
+  padding: 7px 8px 7px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 22px rgba(115, 68, 35, 0.06);
+}
+
+.search-box > i {
+  color: var(--primary);
+}
+
+.search-box input {
+  min-width: 0;
+  flex: 1;
+  outline: none;
+  border: none;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.search-box input::placeholder {
+  color: #aaa19a;
+}
+
+.search-box button {
+  height: 44px;
+  padding: 0 18px;
+  border-radius: 9px;
+  background: var(--primary);
+  color: white;
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: var(--primary-dark);
+}
+
+.search-box button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.quick-info {
+  margin-top: 19px;
+  font-size: 12px;
+  color: #84776d;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.quick-info i {
+  color: #24a96c;
+  margin-right: 5px;
+}
+
+.quick-info .unit-toggle {
+  margin-left: auto;
+  flex: 0 0 auto;
+}
+
+/* HERO DECORATIONS */
+
+.hero-decoration {
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  right: 2%;
+  top: -10px;
+}
+
+.sun-circle {
+  position: absolute;
+  width: 210px;
+  height: 210px;
+  right: 85px;
+  top: 70px;
+  background: linear-gradient(145deg, #ffb34e, #ff7c22);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 25px rgba(244, 119, 33, 0.08),
+    0 0 0 55px rgba(244, 119, 33, 0.05);
+}
+
+.hero-cloud {
+  position: absolute;
+  font-size: 150px;
+  color: white;
+  right: 100px;
+  top: 205px;
+  filter: drop-shadow(0 12px 12px rgba(180, 98, 36, 0.12));
+}
+
+.decoration-circle {
+  position: absolute;
+  border: 2px solid rgba(244, 119, 33, 0.17);
+  border-radius: 50%;
+}
+
+.circle-one {
+  width: 20px;
+  height: 20px;
+  top: 65px;
+  left: 20px;
+}
+
+.circle-two {
+  width: 13px;
+  height: 13px;
+  bottom: 50px;
+  right: 20px;
+}
+
+/* ==============================
+   MESSAGES
+================================ */
+
+.message-area {
+  margin-top: 20px;
+}
+
+.message {
+  padding: 13px 17px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.message.error {
+  background: #fff0ef;
+  color: #d13b32;
+}
+
+.message.loading {
+  background: #fff1e7;
+  color: var(--primary-dark);
+}
+
+/* ==============================
+   WEATHER DASHBOARD
+================================ */
+
+.weather-dashboard {
+  padding: 65px 0 50px;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-heading h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 27px;
+  margin-top: 7px;
+}
+
+.update-time {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.update-time i {
+  color: var(--primary);
+  margin-right: 5px;
+}
+
+/* MAIN WEATHER CARD */
+
+.weather-main-card {
+  min-height: 280px;
+  background: linear-gradient(115deg, #f47721, #ff963f);
+  color: white;
+  border-radius: 22px;
+  padding: 35px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 16px 35px rgba(244, 119, 33, 0.19);
+}
+
+.weather-main-card::after {
+  content: "";
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  right: 25%;
+  top: -200px;
+  border: 1px solid rgba(255, 255, 255, 0.17);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(255, 255, 255, 0.05),
+    0 0 0 70px rgba(255, 255, 255, 0.04);
+}
+
+.weather-main-left,
+.weather-main-right {
+  position: relative;
+  z-index: 1;
+}
+
+.location-label {
+  font-size: 10px;
+  letter-spacing: 1.8px;
+  opacity: 0.85;
+  font-weight: 700;
+}
+
+.weather-main-left h2 {
+  font-family: "Outfit", sans-serif;
+  font-size: 31px;
+  margin-top: 12px;
+}
+
+.country-name {
+  font-size: 13px;
+  opacity: 0.85;
+  margin-top: 4px;
+}
+
+.temperature {
+  font-family: "Outfit", sans-serif;
+  font-size: 75px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-top: 12px;
+}
+
+.temperature span {
+  font-size: 38px;
+  vertical-align: top;
+}
+
+.weather-description {
+  font-size: 15px;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.feels-like {
+  margin-top: 8px;
+  font-size: 12px;
+  opacity: 0.85;
+}
+
+.weather-main-right {
+  text-align: center;
+  min-width: 180px;
+}
+
+.weather-main-right img {
+  width: 145px;
+  height: 145px;
+  object-fit: contain;
+  filter: drop-shadow(0 8px 12px rgba(120, 53, 0, 0.13));
+}
+
+.weather-main-right > p {
+  font-size: 15px;
+  font-weight: 700;
+  text-transform: capitalize;
+}
+
+.min-max {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 12px;
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.min-max i {
+  margin-right: 4px;
+}
+
+/* ==============================
+   DETAIL CARDS
+================================ */
+
+.details-heading {
+  margin-top: 55px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 17px;
+}
+
+.detail-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 23px;
+  min-height: 155px;
+  box-shadow: var(--shadow);
+  transition: 0.3s;
+}
+
+.detail-card:hover {
+  transform: translateY(-5px);
+  border-color: #ffd2b2;
+  box-shadow: 0 15px 30px rgba(115, 68, 35, 0.09);
+}
+
+.detail-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.detail-top > span {
+  font-size: 13px;
+  color: #77716b;
+  font-weight: 600;
+}
+
+.detail-icon {
+  width: 37px;
+  height: 37px;
+  border-radius: 11px;
+  display: grid;
+  place-items: center;
+}
+
+.orange-bg {
+  background: #fff0e5;
+  color: var(--primary);
+}
+
+.yellow-bg {
+  background: #fff6df;
+  color: #e8a327;
+}
+
+.detail-card h3 {
+  font-family: "Outfit", sans-serif;
+  font-size: 26px;
+  margin-top: 17px;
+  overflow-wrap: anywhere;
+}
+
+.detail-card p {
+  color: #aaa19a;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.coordinate-value {
+  font-size: 19px !important;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+.footer {
+  border-top: 1px solid var(--border);
+  min-height: 100px;
+  padding: 27px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.footer-logo {
+  font-family: "Outfit", sans-serif;
+  font-weight: 800;
+  font-size: 18px;
+}
+
+.footer-logo i {
+  color: var(--primary);
+  margin-right: 5px;
+}
+
+.footer p {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.footer p span {
+  color: var(--primary);
+}
+
+.copyright {
+  text-align: right;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1000px) {
+  .app-container {
+    padding: 0 5%;
+  }
+
+  .hero-decoration {
+    right: -100px;
+    opacity: 0.7;
+  }
+
+  .details-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 650px) {
+  .app-container {
+    padding: 0 5%;
+  }
+
+  .header {
+    min-height: 75px;
+  }
+
+  .logo {
+    font-size: 21px;
+  }
+
+  .logo-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .live-status {
+    font-size: 10px;
+  }
+
+  .header-right {
+    gap: 12px;
+  }
+
+  .hero {
+    min-height: 420px;
+    padding: 40px 6%;
+    margin-top: 20px;
+  }
+
+  .hero h1 {
+    font-size: 42px;
+  }
+
+  .hero-content > p {
+    font-size: 13px;
+  }
+
+  .hero-decoration {
+    right: -220px;
+    opacity: 0.25;
+  }
+
+  .search-box {
+    height: 55px;
+    padding-left: 12px;
+    gap: 8px;
+  }
+
+  .search-box input {
+    font-size: 12px;
+  }
+
+  .search-box button {
+    padding: 0 12px;
+    height: 41px;
+  }
+
+  .search-box button span {
+    display: none;
+  }
+
+  .weather-dashboard {
+    padding-top: 45px;
+  }
+
+  .section-heading h2 {
+    font-size: 23px;
+  }
+
+  .update-time {
+    font-size: 10px;
+  }
+
+  .weather-main-card {
+    padding: 28px 6%;
+    min-height: 245px;
+    border-radius: 17px;
+  }
+
+  .weather-main-left h2 {
+    font-size: 23px;
+  }
+
+  .temperature {
+    font-size: 55px;
+  }
+
+  .temperature span {
+    font-size: 27px;
+  }
+
+  .weather-main-right {
+    min-width: 100px;
+  }
+
+  .weather-main-right img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .weather-main-right > p {
+    font-size: 12px;
+  }
+
+  .min-max {
+    gap: 8px;
+    font-size: 10px;
+  }
+
+  .details-grid {
+    gap: 11px;
+  }
+
+  .detail-card {
+    min-height: 140px;
+    padding: 16px;
+  }
+
+  .detail-top > span {
+    font-size: 11px;
+  }
+
+  .detail-icon {
+    width: 32px;
+    height: 32px;
+  }
+
+  .detail-card h3 {
+    font-size: 22px;
+  }
+
+  .footer {
+    justify-content: center;
+    text-align: center;
+    flex-direction: column;
+    padding: 25px 0;
+  }
+
+  .copyright {
+    text-align: center;
+  }
+}
+
+@media (max-width: 380px) {
+  .weather-main-card {
+    padding: 22px 4%;
+  }
+
+  .weather-main-right img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .temperature {
+    font-size: 47px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

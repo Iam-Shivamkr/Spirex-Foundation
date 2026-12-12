@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Weatherly - Live Weather App</title>
+
+    <meta
+      name="description"
+      content="Check real-time weather, temperature, humidity and wind speed with Weatherly."
+    />
+
+    <meta name="theme-color" content="#f47721" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="app-container">
+
+      <!-- MAIN -->
+      <main>
+        <!-- HERO -->
+        <section class="hero">
+          <div class="hero-content">
+            <span class="eyebrow">
+              <i class="fa-solid fa-sun"></i>
+              YOUR WEATHER COMPANION
+            </span>
+
+            <h1>
+              Weather that<br />
+              keeps you <span>ahead.</span>
+            </h1>
+
+            <p>
+              Stay informed about the weather around you. Search any city and
+              explore real-time weather updates.
+            </p>
+
+            <!-- SEARCH -->
+            <form class="search-box" id="searchForm">
+              <i class="fa-solid fa-location-dot"></i>
+
+              <input
+                type="text"
+                id="cityInput"
+                placeholder="Search city name..."
+                autocomplete="off"
+                required
+              />
+
+              <button type="submit" id="searchBtn">
+                <span>Search</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </button>
+            </form>
+
+            <div class="quick-info">
+              <i class="fa-solid fa-circle-check"></i>
+              Real-time weather information
+              <button
+                type="button"
+                class="unit-toggle"
+                id="unitToggle"
+                aria-label="Switch temperature unit"
+              >
+                °C
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-decoration">
+            <div class="sun-circle"></div>
+            <i class="fa-solid fa-cloud hero-cloud"></i>
+            <div class="decoration-circle circle-one"></div>
+            <div class="decoration-circle circle-two"></div>
+          </div>
+        </section>
+
+        <!-- ERROR / LOADING -->
+        <div class="message-area" id="messageArea" aria-live="polite"></div>
+
+        <!-- WEATHER DASHBOARD -->
+        <section class="weather-dashboard" id="weatherDashboard">
+          <!-- SECTION HEADING -->
+          <div class="section-heading">
+            <div>
+              <span class="section-label">WEATHER OVERVIEW</span>
+              <h2>Current Weather</h2>
+            </div>
+
+            <span class="update-time" id="updateTime">
+              <i class="fa-regular fa-clock"></i>
+              Waiting for data
+            </span>
+          </div>
+
+          <!-- MAIN WEATHER CARD -->
+          <div class="weather-main-card">
+            <div class="weather-main-left">
+              <span class="location-label">
+                <i class="fa-solid fa-location-dot"></i>
+                CURRENT LOCATION
+              </span>
+
+              <h2 id="cityName">Bhopal</h2>
+
+              <p class="country-name" id="countryName">Madhya Pradesh, India</p>
+
+              <div class="temperature" id="temperature">--<span>°C</span></div>
+
+              <p class="weather-description" id="description">
+                Search a city to see weather
+              </p>
+
+              <p class="feels-like" id="feelsLike">Feels like --°C</p>
+            </div>
+
+            <div class="weather-main-right">
+              <img
+                src="https://openweathermap.org/img/wn/01d@4x.png"
+                alt="Weather icon"
+                id="weatherIcon"
+              />
+
+              <p id="weatherCondition">Weather</p>
+
+              <div class="min-max">
+                <span>
+                  <i class="fa-solid fa-arrow-down"></i>
+                  <span id="minTemp">--°</span>
+                </span>
+
+                <span>
+                  <i class="fa-solid fa-arrow-up"></i>
+                  <span id="maxTemp">--°</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- WEATHER DETAILS -->
+          <div class="section-heading details-heading">
+            <div>
+              <span class="section-label">WEATHER STATISTICS</span>
+              <h2>Today's Highlights</h2>
+            </div>
+          </div>
+
+          <div class="details-grid">
+            <!-- HUMIDITY -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Humidity</span>
+                <div class="detail-icon orange-bg">
+                  <i class="fa-solid fa-droplet"></i>
+                </div>
+              </div>
+
+              <h3 id="humidity">--%</h3>
+              <p>Relative humidity</p>
+            </div>
+
+            <!-- WIND -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Wind Speed</span>
+                <div class="detail-icon yellow-bg">
+                  <i class="fa-solid fa-wind"></i>
+                </div>
+              </div>
+
+              <h3 id="windSpeed">-- km/h</h3>
+              <p>Current wind speed</p>
+            </div>
+
+            <!-- PRESSURE -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Pressure</span>
+                <div class="detail-icon orange-bg">
+                  <i class="fa-solid fa-gauge-high"></i>
+                </div>
+              </div>
+
+              <h3 id="pressure">-- hPa</h3>
+              <p>Atmospheric pressure</p>
+            </div>
+
+            <!-- VISIBILITY -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Visibility</span>
+                <div class="detail-icon yellow-bg">
+                  <i class="fa-solid fa-eye"></i>
+                </div>
+              </div>
+
+              <h3 id="visibility">-- km</h3>
+              <p>Current visibility</p>
+            </div>
+
+            <!-- CLOUDS -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Cloud Coverage</span>
+                <div class="detail-icon orange-bg">
+                  <i class="fa-solid fa-cloud"></i>
+                </div>
+              </div>
+
+              <h3 id="clouds">--%</h3>
+              <p>Cloudiness level</p>
+            </div>
+
+            <!-- SUNRISE -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Sunrise</span>
+                <div class="detail-icon yellow-bg">
+                  <i class="fa-solid fa-sun"></i>
+                </div>
+              </div>
+
+              <h3 id="sunrise">--:--</h3>
+              <p>Morning sunrise</p>
+            </div>
+
+            <!-- SUNSET -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Sunset</span>
+                <div class="detail-icon orange-bg">
+                  <i class="fa-solid fa-moon"></i>
+                </div>
+              </div>
+
+              <h3 id="sunset">--:--</h3>
+              <p>Evening sunset</p>
+            </div>
+
+            <!-- COORDINATES -->
+            <div class="detail-card">
+              <div class="detail-top">
+                <span>Coordinates</span>
+                <div class="detail-icon yellow-bg">
+                  <i class="fa-solid fa-globe"></i>
+                </div>
+              </div>
+
+              <h3 class="coordinate-value" id="coordinates">--, --</h3>
+              <p>Latitude and longitude</p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
