@@ -93,3 +93,17 @@ Expense Tracker
  A web application that allows users to add, view, and delete expenses while dynamically calculating the total amount using HTML, CSS, and JavaScript.
 
 Submission for this project is 11th December before 07:00 PM.
+
+
+Date:11/12/2026
+
+Intermediate/Advanced
+Task 9:
+*Country Information App*
+
+ A web application that lets users search for a country and dynamically displays details such as its flag, capital, population, region, and currency using HTML, CSS, and JavaScript.
+
+Submission for this project is 12th December before 8:00  PM.
+
+Technical Lead,
+SpireX Foundation.
