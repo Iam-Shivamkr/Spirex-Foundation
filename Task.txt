@@ -107,3 +107,17 @@ Submission for this project is 12th December before 8:00  PM.
 
 Technical Lead,
 SpireX Foundation.
+
+
+Date:12/12/2026
+
+Intermediate/Advanced 
+Task 10:
+*Weather App*
+
+A web application that fetches real-time weather information such as temperature, humidity, and weather conditions from a weather API using HTML, CSS, and JavaScript.
+
+Submission for this project is 13th December before 08:00 PM.
+
+Technical Lead,
+SpireX Foundation.
