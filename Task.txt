@@ -132,3 +132,17 @@ Shopping Cart
 A dynamic web application that allows users to add or remove products, manage quantities, and automatically calculate the total price using HTML, CSS, and JavaScript.
 
 Submission for this project is 14th December before 7:00 PM.
+
+Date:14/12/2026
+
+Intermediate/Advanced 
+Task12:
+Hospital Appointment Website
+
+
+ A user-friendly website that allows patients to view doctors, check available services, and book appointments using HTML, CSS, and JavaScript.
+
+Submission for this task is 15th December before 07.00 PM
+
+Technical Lead,
+SpireX Foundation.
