@@ -121,3 +121,14 @@ Submission for this project is 13th December before 08:00 PM.
 
 Technical Lead,
 SpireX Foundation.
+
+
+Date:13/12/2026
+
+Intermediate/Advanced:
+Task 11:
+Shopping Cart
+
+A dynamic web application that allows users to add or remove products, manage quantities, and automatically calculate the total price using HTML, CSS, and JavaScript.
+
+Submission for this project is 14th December before 7:00 PM.
