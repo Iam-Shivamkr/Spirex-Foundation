@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Find doctors, explore hospital services and book an appointment online.">
+  <title>CarePoint | Hospital Appointment</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✚</span> CarePoint</a>
+    <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a><a href="#services">Services</a><a href="#doctors">Doctors</a>
+      <a href="#appointment" class="nav-cta">Book Appointment</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <span class="eyebrow">YOUR HEALTH, OUR PRIORITY</span>
+        <h1>Healthcare made <span>simple.</span></h1>
+        <p>Find trusted doctors, explore our medical services and book your next appointment in just a few clicks.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#appointment">Book an appointment</a>
+          <a class="text-link" href="#doctors">Meet our doctors →</a>
+        </div>
+        <div class="hero-note"><span class="pulse"></span> Caring for your family, every day.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image"></div>
+        <div class="floating-card"><span class="check">✓</span><div><strong>Easy booking</strong><small>Choose a time that works for you</small></div></div>
+        <div class="hero-stamp">CARE<br>FIRST</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div><strong>20+</strong><span>Experienced doctors</span></div>
+      <div><strong>12</strong><span>Specialist services</span></div>
+      <div><strong>Every day</strong><span>Patient-first care</span></div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="section-heading"><div><span class="eyebrow">WHAT WE OFFER</span><h2>Our medical services</h2></div><p>Professional care and support for your health at every stage.</p></div>
+      <div class="service-grid">
+        <article class="service-card"><span class="service-icon">♡</span><h3>Cardiology</h3><p>Heart health consultations, assessments and ongoing care.</p></article>
+        <article class="service-card"><span class="service-icon">✚</span><h3>General Medicine</h3><p>Everyday health concerns, check-ups and preventive care.</p></article>
+        <article class="service-card"><span class="service-icon">☼</span><h3>Dermatology</h3><p>Care and guidance for skin, hair and nail conditions.</p></article>
+        <article class="service-card"><span class="service-icon">✿</span><h3>Pediatrics</h3><p>Thoughtful medical care for infants, children and teens.</p></article>
+      </div>
+    </section>
+
+    <section class="section doctors-section" id="doctors">
+      <div class="section-heading"><div><span class="eyebrow">MEET OUR TEAM</span><h2>Doctors you can trust</h2></div><p>Select a specialist and book a convenient appointment.</p></div>
+      <div class="doctor-grid">
+        <article class="doctor-card"><img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=600" alt="Portrait of Dr. Aarav Sharma"><div class="doctor-info"><span class="specialty">CARDIOLOGIST</span><h3>Dr. Aarav Sharma</h3><p>Heart &amp; cardiovascular care</p><button class="choose-doctor" data-doctor="Dr. Aarav Sharma">Book with doctor →</button></div></article>
+        <article class="doctor-card"><img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600" alt="Portrait of Dr. Meera Patel"><div class="doctor-info"><span class="specialty">GENERAL PHYSICIAN</span><h3>Dr. Meera Patel</h3><p>General health &amp; wellness</p><button class="choose-doctor" data-doctor="Dr. Meera Patel">Book with doctor →</button></div></article>
+        <article class="doctor-card"><img src="https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=600" alt="Portrait of Dr. Rohan Verma"><div class="doctor-info"><span class="specialty">PEDIATRICIAN</span><h3>Dr. Rohan Verma</h3><p>Child health &amp; development</p><button class="choose-doctor" data-doctor="Dr. Rohan Verma">Book with doctor →</button></div></article>
+      </div>
+    </section>
+
+    <section class="appointment-section" id="appointment">
+      <div class="appointment-intro"><span class="eyebrow">TAKE THE FIRST STEP</span><h2>Book your appointment</h2><p>Complete the form and our reception team will follow up to confirm your appointment.</p><div class="contact-line">☎ &nbsp; Contact reception: +91 98765 43210</div><small>Demo project: submitted appointments are shown on this page only. No real booking is made.</small></div>
+      <form id="appointment-form" class="appointment-form">
+        <div class="form-row"><label>Full name<input type="text" id="patient-name" placeholder="Your full name" required minlength="2"></label><label>Email address<input type="email" id="patient-email" placeholder="you@example.com" required></label></div>
+        <div class="form-row"><label>Phone number<input type="tel" id="patient-phone" placeholder="10-digit phone number" pattern="[0-9]{10}" required></label><label>Choose a service<select id="service" required><option value="">Select service</option><option>Cardiology</option><option>General Medicine</option><option>Dermatology</option><option>Pediatrics</option></select></label></div>
+        <div class="form-row"><label>Preferred doctor<select id="doctor" required><option value="">Select doctor</option><option>Dr. Aarav Sharma</option><option>Dr. Meera Patel</option><option>Dr. Rohan Verma</option></select></label><label>Appointment date<input type="date" id="date" required></label></div>
+        <label>Preferred time<select id="time" required><option value="">Select time</option><option>09:00 AM</option><option>10:00 AM</option><option>11:00 AM</option><option>12:00 PM</option><option>02:00 PM</option><option>03:00 PM</option><option>04:00 PM</option></select></label>
+        <label>Reason for visit <span class="optional">(optional)</span><textarea id="reason" rows="3" placeholder="Briefly describe your concern"></textarea></label>
+        <button class="button primary submit-button" type="submit">Request appointment →</button>
+        <p id="form-message" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">✚</span> CarePoint</a><p>Compassionate care. Healthier lives.</p><small>© 2026 CarePoint. Demo website for learning purposes.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
