@@ -146,3 +146,17 @@ Submission for this task is 15th December before 07.00 PM
 
 Technical Lead,
 SpireX Foundation.
+
+
+Date:15/12/2026
+ 
+Intermediate/Advanced 
+Task13:
+ *College Management frontend* 
+
+A college website interface for displaying departments, courses, faculty, students, events, and other college information using HTML, CSS, and JavaScript.
+
+Submission for this task is 16th December before 07:00PM
+
+Technical Lead,
+SpireX Foundation.
