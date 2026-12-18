@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Discover internships, apply to opportunities, and track your applications in one student-friendly portal.">
+  <title>InternHub — Student Internship Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="InternHub home"><span class="brand-mark">i</span><span>intern<span
+            class="brand-accent">hub</span></span></a>
+      <div class="nav-label">WORKSPACE</div>
+      <nav class="side-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="discover"><span>⌕</span> Discover internships</button>
+        <button class="nav-item" data-view="applications"><span>▤</span> My applications <b
+            id="nav-app-count">0</b></button>
+        <button class="nav-item" data-view="saved"><span>♡</span> Saved internships</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="help-card">
+          <div class="help-icon">✦</div><strong>Build your future</strong>
+          <p>Every opportunity is a step closer to your dream career.</p>
+        </div>
+        <div class="profile">
+          <div class="avatar">SK</div>
+          <div><strong>Student</strong><small>Student account</small></div><span class="profile-dots">•••</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Open menu">☰</button>
+        <div class="breadcrumb">Workspace <span>/</span> <strong id="breadcrumb-current">Discover</strong></div>
+        <div class="top-actions"><span class="status-dot"></span><span class="welcome">Welcome back!</span>
+          <div class="avatar small">SK</div>
+        </div>
+      </header>
+      <section class="content">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow"><span class="spark">✦</span> YOUR NEXT OPPORTUNITY</div>
+            <h1 id="page-title">Find your <span>next internship.</span></h1>
+            <p id="page-subtitle">Explore opportunities that match your skills and career goals.</p>
+          </div>
+          <div class="heading-art" aria-hidden="true"><span class="art-circle"></span><span
+              class="art-star">✦</span><span class="art-lines">↗</span></div>
+        </div>
+        <section class="stats" aria-label="Application summary">
+          <article class="stat-card">
+            <div class="stat-top"><span>Available internships</span><span class="stat-icon purple">⌕</span></div><strong
+              id="stat-open">0</strong><small><span class="green-text">●</span> Explore new opportunities</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Applications sent</span><span class="stat-icon blue">▤</span></div><strong
+              id="stat-applied">0</strong><small>Across all internship roles</small>
+          </article>
+          <article class="stat-card">
+            <div class="stat-top"><span>Shortlisted</span><span class="stat-icon orange">✧</span></div><strong
+              id="stat-shortlisted">0</strong><small><span class="green-text">●</span> Keep up the momentum</small>
+          </article>
+        </section>
+        <section class="search-panel">
+          <div class="search-wrap"><span>⌕</span><input id="search" type="search"
+              placeholder="Search roles, companies, or skills..." aria-label="Search internships"></div>
+          <select id="domain-filter" aria-label="Filter by domain">
+            <option value="">All domains</option>
+            <option>Web Development</option>
+            <option>UI/UX Design</option>
+            <option>Data Science</option>
+            <option>Marketing</option>
+            <option>Cybersecurity</option>
+          </select>
+          <select id="type-filter" aria-label="Filter by work type">
+            <option value="">All work types</option>
+            <option>Remote</option>
+            <option>Hybrid</option>
+            <option>On-site</option>
+          </select>
+          <button id="clear-filters" class="clear-btn">Reset</button>
+        </section>
+        <div class="section-heading">
+          <div>
+            <h2><span id="listing-title">Recommended for you</span> <span class="count" id="result-count">0</span></h2>
+            <p>Handpicked opportunities to kick-start your career.</p>
+          </div><select id="sort-filter" aria-label="Sort internships">
+            <option value="featured">Sort: Featured</option>
+            <option value="newest">Newest first</option>
+            <option value="stipend">Highest stipend</option>
+          </select>
+        </div>
+        <div id="internship-grid" class="internship-grid"></div>
+        <div id="empty-state" class="empty-state hidden">
+          <div>⌕</div>
+          <h3>No internships found</h3>
+          <p>Try changing your search or filters to find more opportunities.</p><button class="primary-btn"
+            id="empty-reset">Clear filters</button>
+        </div>
+        <footer>© 2026 InternHub <span>Made for students, built for opportunity.</span></footer>
+      </section>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modal-backdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" id="modal-close" aria-label="Close dialog">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+
+</html>

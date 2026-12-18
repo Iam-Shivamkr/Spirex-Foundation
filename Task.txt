@@ -160,3 +160,17 @@ Submission for this task is 16th December before 07:00PM
 
 Technical Lead,
 SpireX Foundation.
+
+Date:17/12/2026
+
+Intermediate/Advanced 
+Task14:
+ Student Internship Portal   
+
+A portal where students can explore internships, view details, apply for opportunities, and track applications using HTML, CSS, and JavaScript.
+
+Submission for this task is
+18th December before 09.00PM
+
+Technical Lead,
+SpireX Foundation.
