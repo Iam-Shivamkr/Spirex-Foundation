@@ -174,3 +174,18 @@ Submission for this task is
 
 Technical Lead,
 SpireX Foundation.
+
+Date: 20/12/2026
+
+Intermediate/Advanced
+
+Task 15:
+Employee Management System 
+
+Develop an Employee Management System where users can add, view, update, delete, and manage employee details using HTML, CSS, and JavaScript.
+
+Submission Deadline:
+21st December before 09:00 PM.
+
+Communication Coordinator,
+SpireX Foundation.
