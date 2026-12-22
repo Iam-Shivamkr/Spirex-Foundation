@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fork & Flame | Restaurant Management</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">F<span>+</span></div><div><strong>Fork & Flame</strong><small>Restaurant Suite</small></div></div>
+      <div class="side-label">WORKSPACE</div>
+      <nav id="nav">
+        <button class="nav-item active" data-view="dashboard"><span>◫</span> Dashboard</button>
+        <button class="nav-item" data-view="restaurant"><span>⌂</span> Restaurant Details</button>
+        <button class="nav-item" data-view="menu"><span>♨</span> Menu Management</button>
+        <button class="nav-item" data-view="customers"><span>♙</span> Customers</button>
+        <button class="nav-item" data-view="orders"><span>▤</span> Orders</button>
+        <button class="nav-item" data-view="billing"><span>₹</span> Billing & Invoices</button>
+        <button class="nav-item" data-view="reports"><span>▥</span> Reports</button>
+        <button class="nav-item" data-view="settings"><span>⚙</span> Settings</button>
+      </nav>
+      <div class="sidebar-bottom"><div class="avatar">SK</div><div><strong>Restaurant Admin</strong><small>Administrator</small></div><span class="dots">•••</span></div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu">☰</button>
+        <div><p class="eyebrow">MONDAY, DECEMBER 22, 2026</p><h1 id="pageTitle">Dashboard</h1></div>
+        <div class="top-actions"><div class="search-wrap"><span>⌕</span><input id="globalSearch" placeholder="Search anything..." /></div><button class="icon-btn" id="quickOrder" title="Create order">＋</button><div class="top-avatar">SK</div></div>
+      </header>
+      <section id="content" class="content"></section>
+      <footer>© 2026 Fork & Flame Restaurant Suite <span>Made for smooth service <b>♥</b></span></footer>
+    </main>
+  </div>
+  <div id="modalRoot"></div>
+  <div id="toastRoot" class="toast-root"></div>
+  <script src="script.js"></script>
+</body>
+</html>
