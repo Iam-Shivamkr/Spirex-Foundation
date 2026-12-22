@@ -204,3 +204,18 @@ Submission Deadline:
 
 Communication Coordinator,
 SpireX Foundation.
+
+Date: 22/12/2026
+
+Intermediate/Advanced
+
+Task 16:
+Travel Booking Website
+
+Develop a Travel Booking Website where users can explore destinations, search for available trips, view travel packages, book tickets, manage reservations, and view booking details using HTML, CSS, and JavaScript.
+
+Submission Deadline:
+23rd December before 09:00 PM.
+
+Communication Coordinator,
+SpireX Foundation.
