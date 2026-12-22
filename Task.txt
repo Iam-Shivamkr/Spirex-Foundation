@@ -209,7 +209,7 @@ Date: 22/12/2026
 
 Intermediate/Advanced
 
-Task 16:
+Task 17:
 Travel Booking Website
 
 Develop a Travel Booking Website where users can explore destinations, search for available trips, view travel packages, book tickets, manage reservations, and view booking details using HTML, CSS, and JavaScript.
