@@ -189,3 +189,18 @@ Submission Deadline:
 
 Communication Coordinator,
 SpireX Foundation.
+
+Date: 21/12/2026
+
+Intermediate/Advanced
+
+Task 16:
+Restaurant Management System
+
+Develop a Restaurant Management System where users can add, view, update, delete, and manage restaurant details, menu items, customer orders, and billing using HTML, CSS, and JavaScript.
+
+Submission Deadline:
+22nd December before 09:00 PM.
+
+Communication Coordinator,
+SpireX Foundation.
