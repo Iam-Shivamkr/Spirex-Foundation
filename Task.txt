@@ -219,3 +219,18 @@ Submission Deadline:
 
 Communication Coordinator,
 SpireX Foundation.
+
+Date: 23/12/2026
+
+Intermediate/Advanced
+
+Task 18:
+Virtual Keyboard
+
+Develop a Virtual Keyboard where users can type text using an on-screen keyboard. Include alphabet keys, number keys, special characters, spacebar, backspace, enter, shift, and caps lock functionalities using HTML, CSS, and JavaScript.
+
+Submission Deadline:
+24th December before 09:00 PM.
+
+Communication Coordinator,
+SpireX Foundation.
