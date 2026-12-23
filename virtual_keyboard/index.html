@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2ec">
+  <title>Virtual Keyboard | Type Studio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Type Studio home">
+        <span class="brand-icon">⌨</span>
+        <span>type<span class="brand-accent">studio</span></span>
+      </a>
+      <div class="topbar-right">
+        <span class="status-dot"></span>
+        <span class="status-label">Virtual keyboard ready</span>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> INTERACTIVE TYPING TOOL</div>
+      <h1>Every key.<br><span>At your fingertips.</span></h1>
+      <p>Practice typing, test your keyboard, or write something quick with this elegant on-screen keyboard.</p>
+    </section>
+
+    <section class="workspace" aria-label="Virtual keyboard workspace">
+      <div class="editor-card">
+        <div class="editor-head">
+          <div>
+            <div class="section-label">YOUR TEXT</div>
+            <div class="editor-subtitle">Start typing or use the keys below</div>
+          </div>
+          <div class="editor-actions">
+            <button class="tool-btn" id="selectAllBtn" type="button" title="Select all text">Select all</button>
+            <button class="tool-btn" id="copyBtn" type="button" title="Copy text">Copy <span>↗</span></button>
+            <button class="tool-btn clear-btn" id="clearBtn" type="button">Clear</button>
+          </div>
+        </div>
+        <textarea id="textInput" spellcheck="false" placeholder="Your words go here…&#10;&#10;Click a key below or use your physical keyboard to begin."></textarea>
+        <div class="editor-foot">
+          <span id="typingStatus"><span class="status-dot small"></span> Ready to type</span>
+          <span><strong id="charCount">0</strong> characters <span class="foot-divider">·</span> <strong id="wordCount">0</strong> words</span>
+        </div>
+      </div>
+
+      <div class="keyboard-card">
+        <div class="keyboard-head">
+          <div>
+            <div class="section-label">ON-SCREEN KEYBOARD</div>
+            <div class="keyboard-subtitle">Click keys to type</div>
+          </div>
+          <div class="keyboard-controls">
+            <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false"><span class="sound-icon">♫</span> Sound <span class="toggle-track"><span></span></span></button>
+            <span class="layout-pill"><span class="layout-dot"></span> EN · US</span>
+          </div>
+        </div>
+        <div class="keyboard" id="keyboard" aria-label="Virtual keyboard">
+          <div class="key-row" data-row="number">
+            <button class="key symbol-key" data-key="`" data-shift="~"><span>~</span><strong>`</strong></button>
+            <button class="key symbol-key" data-key="1" data-shift="!"><span>!</span><strong>1</strong></button>
+            <button class="key symbol-key" data-key="2" data-shift="@"><span>@</span><strong>2</strong></button>
+            <button class="key symbol-key" data-key="3" data-shift="#"><span>#</span><strong>3</strong></button>
+            <button class="key symbol-key" data-key="4" data-shift="$"><span>$</span><strong>4</strong></button>
+            <button class="key symbol-key" data-key="5" data-shift="%"><span>%</span><strong>5</strong></button>
+            <button class="key symbol-key" data-key="6" data-shift="^"><span>^</span><strong>6</strong></button>
+            <button class="key symbol-key" data-key="7" data-shift="&amp;"><span>&amp;</span><strong>7</strong></button>
+            <button class="key symbol-key" data-key="8" data-shift="*"><span>*</span><strong>8</strong></button>
+            <button class="key symbol-key" data-key="9" data-shift="("><span>(</span><strong>9</strong></button>
+            <button class="key symbol-key" data-key="0" data-shift=")"><span>)</span><strong>0</strong></button>
+            <button class="key symbol-key" data-key="-" data-shift="_"><span>_</span><strong>-</strong></button>
+            <button class="key symbol-key" data-key="=" data-shift="+"><span>+</span><strong>=</strong></button>
+            <button class="key wide-key action-key" data-action="backspace">⌫ <small>Backspace</small></button>
+          </div>
+          <div class="key-row">
+            <button class="key wide-key action-key" data-action="tab">Tab <small>↹</small></button>
+            <button class="key letter-key" data-key="q">Q</button><button class="key letter-key" data-key="w">W</button>
+            <button class="key letter-key" data-key="e">E</button><button class="key letter-key" data-key="r">R</button>
+            <button class="key letter-key" data-key="t">T</button><button class="key letter-key" data-key="y">Y</button>
+            <button class="key letter-key" data-key="u">U</button><button class="key letter-key" data-key="i">I</button>
+            <button class="key letter-key" data-key="o">O</button><button class="key letter-key" data-key="p">P</button>
+            <button class="key symbol-key" data-key="[" data-shift="{"><span>{</span><strong>[</strong></button>
+            <button class="key symbol-key" data-key="]" data-shift="}"><span>}</span><strong>]</strong></button>
+            <button class="key symbol-key" data-key="\\\\" data-shift="|"><span>|</span><strong>\\</strong></button>
+          </div>
+          <div class="key-row">
+            <button class="key extra-wide action-key" data-action="caps" aria-pressed="false">Caps Lock</button>
+            <button class="key letter-key" data-key="a">A</button><button class="key letter-key" data-key="s">S</button>
+            <button class="key letter-key" data-key="d">D</button><button class="key letter-key" data-key="f">F</button>
+            <button class="key letter-key" data-key="g">G</button><button class="key letter-key" data-key="h">H</button>
+            <button class="key letter-key" data-key="j">J</button><button class="key letter-key" data-key="k">K</button>
+            <button class="key letter-key" data-key="l">L</button>
+            <button class="key symbol-key" data-key=";" data-shift=":"><span>:</span><strong>;</strong></button>
+            <button class="key symbol-key" data-key="'" data-shift='"'><span>"</span><strong>'</strong></button>
+            <button class="key extra-wide action-key" data-action="enter">Enter ↵</button>
+          </div>
+          <div class="key-row">
+            <button class="key extra-wide action-key shift-key" data-action="shift" aria-pressed="false">⇧ Shift</button>
+            <button class="key letter-key" data-key="z">Z</button><button class="key letter-key" data-key="x">X</button>
+            <button class="key letter-key" data-key="c">C</button><button class="key letter-key" data-key="v">V</button>
+            <button class="key letter-key" data-key="b">B</button><button class="key letter-key" data-key="n">N</button>
+            <button class="key letter-key" data-key="m">M</button>
+            <button class="key symbol-key" data-key="," data-shift="&lt;"><span>&lt;</span><strong>,</strong></button>
+            <button class="key symbol-key" data-key="." data-shift="&gt;"><span>&gt;</span><strong>.</strong></button>
+            <button class="key symbol-key" data-key="/" data-shift="?"><span>?</span><strong>/</strong></button>
+            <button class="key extra-wide action-key shift-key" data-action="shift">⇧ Shift</button>
+          </div>
+          <div class="key-row bottom-row">
+            <button class="key action-key" data-action="ctrl">Ctrl</button>
+            <button class="key action-key" data-action="alt">Alt</button>
+            <button class="key action-key" data-action="select">☷</button>
+            <button class="key space-key" data-action="space"><span>Space</span></button>
+            <button class="key action-key" data-action="alt">Alt</button>
+            <button class="key action-key" data-action="delete">Del</button>
+            <button class="key action-key arrow-key" data-action="left">←</button>
+            <button class="key action-key arrow-key" data-action="right">→</button>
+          </div>
+        </div>
+        <div class="keyboard-footer">
+          <span><kbd>Shift</kbd> + key for symbols & uppercase</span>
+          <span><kbd>Caps</kbd> toggles letter case</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bottom-tools">
+      <div class="tip-card"><span class="tip-icon">✦</span><div><strong>Typing tip</strong><p>Use Shift for one uppercase letter, or Caps Lock to keep it on.</p></div></div>
+      <button class="download-btn" id="downloadBtn" type="button"><span>↓</span> Download as .TXT</button>
+    </section>
+
+    <footer><span>TYPE<span class="brand-accent">STUDIO</span></span><span>Made for a better typing experience <span class="footer-heart">♥</span></span></footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
