@@ -234,3 +234,18 @@ Submission Deadline:
 
 Communication Coordinator,
 SpireX Foundation.
+
+Date: 24/12/2026
+
+Intermediate/Advanced
+
+Task 19:
+Colour Palette Generator
+
+Develop a Colour Palette Generator where users can generate random colour palettes, view HEX and RGB color codes, copy colour codes, lock preferred colours, and generate new colour combinations using HTML, CSS, and JavaScript.
+
+Submission Deadline:
+25th December before 09:00 PM.
+
+Communication Coordinator,
+SpireX Foundation.
