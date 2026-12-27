@@ -366,6 +366,167 @@ nav {
     color: white;
 }
 
+/* HIGHLIGHTED FINAL PROJECT */
+
+.final-project-highlight {
+    margin: 0 0 70px;
+    padding: 28px;
+    border: 1px solid rgba(57, 133, 255, .55);
+    border-radius: 16px;
+    background:
+        radial-gradient(circle at 100% 0, rgba(57, 133, 255, .16), transparent 38%),
+        linear-gradient(145deg, #131e35, #0b1324);
+    box-shadow: 0 18px 50px rgba(0, 0, 0, .22);
+}
+
+.final-project-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.final-project-heading small {
+    color: #75aaff;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.final-project-heading h2 {
+    margin-top: 7px;
+    font-size: 28px;
+}
+
+.final-project-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr);
+    gap: 24px;
+    padding-top: 24px;
+}
+
+.final-project-image {
+    height: 260px;
+    margin: 0;
+}
+
+.final-project-details {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.final-project-title {
+    color: var(--text);
+    font-size: 21px;
+    font-weight: 800;
+}
+
+.final-project-details > p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.75;
+    margin-top: 12px;
+}
+
+.final-project-details .task-info {
+    margin-top: 18px;
+}
+
+/* FINAL PROJECT TEAM */
+
+.team-section {
+    padding: 35px 0 90px;
+}
+
+.team-heading {
+    margin-bottom: 28px;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.member-card {
+    min-height: 155px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    padding: 26px;
+    background: linear-gradient(145deg, #131e35, #0e1628);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    transition: .35s;
+}
+
+.member-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(57, 133, 255, .55);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .22);
+}
+
+.member-leader {
+    border-color: rgba(255, 107, 69, .75);
+    background:
+        linear-gradient(145deg, rgba(255, 107, 69, .08), transparent 48%),
+        linear-gradient(145deg, #131e35, #0e1628);
+}
+
+.member-badge {
+    flex: 0 0 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: rgba(255, 107, 69, .16);
+    color: #ff8a6d;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.member-badge.pink { background: rgba(236, 72, 153, .14); color: #ec4899; }
+.member-badge.blue { background: rgba(57, 133, 255, .14); color: #75aaff; }
+.member-badge.green { background: rgba(74, 222, 128, .14); color: #4ade80; }
+.member-badge.purple { background: rgba(168, 85, 247, .14); color: #b879f7; }
+.member-badge.amber { background: rgba(245, 158, 11, .14); color: #f59e0b; }
+
+.member-role {
+    display: block;
+    color: #75aaff;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.2px;
+    margin-bottom: 7px;
+}
+
+.member-leader .member-role {
+    color: #ff8a6d;
+}
+
+.member-card h3 {
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.member-card p {
+    color: #78adff;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.member-card small {
+    display: block;
+    color: var(--muted);
+    font-size: 10px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
 /* TECHNOLOGY */
 
 .technology {
@@ -407,6 +568,18 @@ footer span {
     .task-grid {
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .final-project-content {
+        grid-template-columns: 1fr;
+    }
+
+    .final-project-image {
+        height: 230px;
+    }
 }
 
 @media(max-width:600px) {
@@ -441,6 +614,10 @@ footer span {
     }
 
     .task-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
         grid-template-columns: 1fr;
     }
 
